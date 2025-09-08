@@ -1,0 +1,16 @@
+
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{00000000-0000-0000-0000-000000000000}</ProjectGuid>
+    <MainSource>PedidosApp.dpr</MainSource>
+    <Config Condition="'$(Config)'==''">Debug</Config>
+    <DCC_UsePackage>vcl;rtl;dbrtl;vcldb;FireDAC;FireDACSqliteDriver;FireDACMySQLDriver;FireDACCommon;FireDACCommonDriver;bindcomp;bindcompvcl;dbexpress;IndySystem</DCC_UsePackage>
+    <ProjectVersion>19.2</ProjectVersion>
+    <FrameworkType>VCL</FrameworkType>
+    <Base>True</Base>
+    <Platform Condition="'$(Platform)'==''">Win32</Platform>
+    <TargetedPlatforms>1</TargetedPlatforms>
+    <AppType>Application</AppType>
+    <SanitizedProjectName>PedidosApp</SanitizedProjectName>
+  </PropertyGroup>
+</Project>
